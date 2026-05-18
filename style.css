@@ -1,0 +1,268 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.custom-navbar {
+  background: #0c0c10;
+  border-bottom: 2px solid #ff6a00;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff !important;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #b08cff;
+}
+
+.navbar-center-text {
+  color: #d6d6d6;
+  font-size: 0.95rem;
+}
+
+.btn-night {
+  background: #b08cff;
+  color: #121212;
+  border: none;
+  font-weight: 700;
+}
+
+.btn-night:hover {
+  background: #9d7bff;
+  color: #121212;
+}
+
+.hero-section {
+  min-height: 55vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),
+    url("https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #00eaff;
+  text-shadow: 0 0 16px rgba(0, 234, 255, 0.45);
+}
+
+.hero-subtitle {
+  color: #d9c6ff;
+  font-size: 1.1rem;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.section-box,
+.cart-box {
+  background: #111217;
+  border: 1px solid #22242d;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 24px rgba(0, 234, 255, 0.06);
+}
+
+.menu-block {
+  margin-bottom: 30px;
+}
+
+.menu-block h3 {
+  color: #00eaff;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.menu-block h4 {
+  color: #b08cff;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+.menu-block ul {
+  padding-left: 20px;
+}
+
+.menu-block li {
+  color: #d2d2d2;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.filter-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: end;
+  margin-bottom: 25px;
+}
+
+.filter-btn {
+  background: #1b1c22;
+  color: #d8d8d8;
+  border: 1px solid #2a2c34;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #b08cff;
+  color: #111;
+  border-color: #b08cff;
+}
+
+.product-card {
+  background: #13141a;
+  border: 1px solid #23252e;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(176, 140, 255, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.product-card .card-body {
+  padding: 18px;
+}
+
+.product-tag {
+  color: #00eaff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.product-name {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+.product-description {
+  color: #bcbcbc;
+  font-size: 0.95rem;
+  min-height: 48px;
+}
+
+.product-price {
+  color: #00eaff;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.btn-add-cart {
+  width: 100%;
+  background: #b08cff;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn-add-cart:hover {
+  background: #9d7bff;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #23242c;
+  animation: fadeInUp 0.25s ease;
+}
+
+.cart-total {
+  color: #b08cff;
+  font-weight: 900;
+  font-size: 1.5rem;
+}
+
+.btn-remove,
+.btn-clear {
+  border: 1px solid #ff5f5f;
+  color: #ff5f5f;
+  background: transparent;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 700;
+}
+
+.btn-remove:hover,
+.btn-clear:hover {
+  background: #ff5f5f;
+  color: #111;
+}
+
+.custom-footer {
+  background: #0c0c10;
+  border-top: 1px solid #23242c;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-center-text {
+    display: none;
+  }
+
+  .main-title {
+    font-size: 2.6rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}
